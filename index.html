@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#1558ad">
   <title>임수만 교수 명함</title>
   <meta property="og:title" content="임수만 교수 명함">
-  <meta property="og:description" content="전북대학교 유연인쇄전자전문대학원 정교수">
+  <meta property="og:description" content="전북대학교 유연인쇄전자전문대학원 교수">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://isac8058.github.io/card/">
   <meta property="og:image" content="https://isac8058.github.io/card/og.png">
@@ -28,11 +28,9 @@
     }
     main { width:min(100%, 460px); margin:auto; background:white;
       padding:0 clamp(20px,6.67vw,32px) 16px; position:relative; }
-    h1,p,dl,dd { margin:0; }
+    h1,h2,h3,p,dl,dd,ul { margin:0; }
     a { text-decoration:none; color:inherit; }
     header { padding-top:27px; }
-    .waves { position:absolute; top:0; right:0; width:46%; height:auto;
-      pointer-events:none; opacity:.74; }
     .school { color:var(--blue); font-size:21px; font-weight:750; letter-spacing:-.035em; }
     .dept { font-size:15px; font-weight:550; margin-top:3px; letter-spacing:-.03em; }
     .identity { display:flex; align-items:center; gap:clamp(18px,6vw,30px); margin:25px 0 16px; }
@@ -42,7 +40,7 @@
     h1 { font-size:clamp(28px,9vw,38px); font-weight:750; letter-spacing:.055em; line-height:1.35; }
     .rank { color:var(--blue); font-size:15px; font-weight:650; }
     .english { margin-top:4px; font-size:19px; font-weight:500; letter-spacing:.01em; }
-    .affiliation { font-size:14px; line-height:1.48; color:#48607b; text-wrap:pretty; }
+    .affiliation { font-size:14px; line-height:1.48; color:#48607b; text-wrap:balance; }
     dl { border-top:1px solid var(--line); margin:19px 0 0; padding:14px 0 18px;
       display:grid; grid-template-columns:23% minmax(0,1fr); align-items:baseline; row-gap:2px; }
     dt { font-size:13px; color:var(--blue); font-weight:650; }
@@ -53,15 +51,31 @@
     .actions > * {
       display:flex; align-items:center; justify-content:center; gap:7px; min-height:50px;
       font:inherit; font-weight:650; letter-spacing:-.025em; font-size:15px;
-      color:var(--ink); border:1px solid #c8d6e6; background:white; border-radius:10px;
+      color:var(--ink); border:1px solid #bdccde; background:white; border-radius:6px;
       cursor:pointer; padding:9px 4px; text-align:center; touch-action:manipulation;
     }
     .actions svg { width:19px; height:19px; flex:none; fill:none; stroke:currentColor;
       stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
-    #share { background:var(--blue); color:white; border-color:var(--blue); }
-    #save { background:#eaf2fe; color:#104d9b; border-color:transparent; }
+    #share, #save { color:var(--blue); border-color:var(--blue); }
     .actions > :active { filter:brightness(.92); }
     :focus-visible { outline:3px solid #2876db; outline-offset:3px; }
+    .bio { margin-top:32px; padding-top:22px; border-top:1px solid var(--ink); }
+    h2 { font-size:23px; line-height:1.4; font-weight:750; letter-spacing:-.03em; }
+    h3 { font-size:16px; line-height:1.5; font-weight:700; color:var(--blue);
+      margin:24px 0 8px; letter-spacing:-.025em; }
+    h2 + h3 { margin-top:15px; }
+    .bio ul { list-style:none; padding:0; }
+    .bio li, .results { font-size:15px; line-height:1.58; letter-spacing:-.02em;
+      padding:11px 0; border-top:1px solid var(--line); }
+    .bio li { display:grid; grid-template-columns:5.2em minmax(0,1fr); gap:12px;
+      align-items:baseline; }
+    .year { font-size:13px; font-variant-numeric:tabular-nums; color:#425e7b;
+      font-weight:550; white-space:nowrap; }
+    .bio li span:last-child { text-wrap:pretty; }
+    .group { display:inline-block; }
+    .profiles { margin-top:14px; }
+    .profiles a { font-size:14px; border-color:#91a9c6; }
+    .profiles svg { width:16px; height:16px; stroke:var(--blue); }
     .qr { display:block; margin:16px auto 0; width:148px; height:148px; image-rendering:pixelated; }
     #notice:not(:empty), #manual:not([hidden]) {
       position:fixed; bottom:24px; left:50%; transform:translateX(-50%);
@@ -70,47 +84,20 @@
     }
     #manual input { width:100%; margin-top:8px; font-size:16px; padding:6px; }
     @media (min-width:500px) {
-      body { background:#f2f6fb; padding:32px 0; }
-      main { box-shadow:0 8px 40px #102c5012; border-radius:20px; }
-      .waves { border-top-right-radius:20px; }
+      body { padding:24px 0; }
     }
     @media (max-width:345px) {
       .actions > * { font-size:14px; gap:5px; }
       .name { gap:6px; }
       .rank { font-size:14px; }
       dd:last-child { font-size:13px; }
+      .bio li { font-size:14px; gap:9px; }
+      .profiles a { font-size:13px; }
     }
   </style>
 </head>
 <body>
 <main>
-  <svg class="waves" aria-hidden="true" viewBox="0 0 500 156" fill="none" stroke="url(#ink)" stroke-width="1.45">
-    <defs>
-      <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" x2="500">
-        <stop stop-color="#165eb8" stop-opacity="0"/>
-        <stop offset=".52" stop-color="#165eb8" stop-opacity=".8"/>
-        <stop offset="1" stop-color="#165eb8"/>
-      </linearGradient>
-    </defs>
-    <path d="M0 75 C100 72 112 -54 285 36 S442 38 570 36"/>
-    <path d="M0 76 C100 75 112 -39 285 39 S442 30 570 40"/>
-    <path d="M0 78 C100 77 112 -25 285 42 S442 22 570 43"/>
-    <path d="M0 79 C100 80 112 -10 285 45 S442 13 570 47"/>
-    <path d="M0 80 C100 82 112 5 285 48 S442 5 570 51"/>
-    <path d="M0 82 C100 85 112 20 285 50 S442 -3 570 55"/>
-    <path d="M0 83 C100 87 112 34 285 53 S442 -11 570 58"/>
-    <path d="M0 84 C100 90 112 49 285 56 S442 -20 570 62"/>
-    <path d="M0 86 C100 92 112 64 285 59 S442 -28 570 66"/>
-    <path d="M0 87 C100 95 112 78 285 62 S442 -36 570 69"/>
-    <path d="M0 89 C100 97 112 93 285 65 S442 -44 570 73"/>
-    <path d="M0 90 C100 100 112 108 285 68 S442 -53 570 77"/>
-    <path d="M0 91 C100 102 112 122 285 71 S442 -61 570 80"/>
-    <path d="M0 93 C100 105 112 137 285 73 S442 -69 570 84"/>
-    <path d="M0 94 C100 107 112 152 285 76 S442 -77 570 88"/>
-    <path d="M0 95 C100 110 112 167 285 79 S442 -86 570 92"/>
-    <path d="M0 97 C100 112 112 181 285 82 S442 -94 570 95"/>
-    <path d="M0 98 C100 115 112 196 285 85 S442 -102 570 99"/>
-  </svg>
   <header>
     <p class="school">전북대학교</p>
     <p class="dept">유연인쇄전자전문대학원</p>
@@ -118,11 +105,11 @@
   <div class="identity">
     <img class="photo" src="photo.jpg" alt="임수만 교수">
     <div>
-      <div class="name"><h1>임수만</h1><span class="rank">정교수</span></div>
+      <div class="name"><h1>임수만</h1><span class="rank">교수</span></div>
       <p class="english" lang="en">Sooman Lim</p>
     </div>
   </div>
-  <p class="affiliation" lang="en">Professor, Graduate School of Flexible and Printable Electronics, <span style="display:inline-block">Jeonbuk National University</span></p>
+  <p class="affiliation" lang="en">Professor, Graduate School of <span class="group">Flexible and Printable Electronics,</span> <span class="group">Jeonbuk National University</span></p>
   <dl>
     <dt>휴대폰</dt><dd><a href="tel:+821073487325">010 7348 7325</a></dd>
     <dt>메일</dt><dd><a href="mailto:smlim@jbnu.ac.kr">smlim@jbnu.ac.kr</a></dd>
@@ -145,6 +132,37 @@
     <a href="mailto:smlim@jbnu.ac.kr">
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>
       메일 보내기
+    </a>
+  </div>
+  <section class="bio" aria-labelledby="bio-title">
+    <h2 id="bio-title">약력</h2>
+    <h3>경력</h3>
+    <ul>
+      <li><span class="year">2016~현재</span> <span>전북대학교 <span class="group">유연인쇄전자전문대학원 교수</span></span></li>
+      <li><span class="year">2016</span> <span lang="en">BASF <span class="group">Principal Research Scientist</span></span></li>
+      <li><span class="year">2015</span> <span>성균관대학교 박사후연구원</span></li>
+      <li><span class="year">2012~2014</span> <span>University of Minnesota 박사후연구원</span></li>
+      <li><span class="year">2012</span> <span><span class="group">Western Michigan University</span> 공학박사</span></li>
+    </ul>
+    <h3>대외 활동</h3>
+    <ul>
+      <li><span class="year">2024~현재</span> <span>국가기술표준원 <span class="group">IEC TC119</span> <span class="group">인쇄전자 전문위원</span></span></li>
+      <li><span class="year">2026~현재</span> <span>IEC TC119 국제표준 제안 <span class="group">프로젝트 리더</span></span></li>
+      <li><span class="year">2026~현재</span> <span>Materials Chemistry Frontiers <span class="group">(RSC) 객원 편집위원</span></span></li>
+      <li><span class="year">2022~현재</span> <span>국방 R&amp;D 평가 기획위원</span></li>
+      <li><span class="year">2019~현재</span> <span>중소벤처기업부 R&amp;D 평가위원</span></li>
+    </ul>
+    <h3>연구 실적</h3>
+    <p class="results">논문 129편, 피인용 3,343회, <span class="group">h-index 33,</span> <span class="group">특허 출원 17건 중 등록 11건</span></p>
+  </section>
+  <div class="actions profiles">
+    <a href="https://isac8058.github.io/ppel-lab/#professor" target="_blank" rel="noopener noreferrer">
+      연구실 홈페이지
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg>
+    </a>
+    <a href="https://scholar.google.co.kr/citations?user=YzC1uPAAAAAJ" target="_blank" rel="noopener noreferrer" lang="en">
+      Google Scholar
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg>
     </a>
   </div>
   <img class="qr" src="qr.png" width="148" height="148" alt="임수만 교수 명함 QR">
