@@ -1,0 +1,16 @@
+{
+  "name": "임수만 명함",
+  "short_name": "임수만 명함",
+  "lang": "ko",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1558ad",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
